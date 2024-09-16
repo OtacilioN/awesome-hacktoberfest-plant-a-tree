@@ -15,6 +15,7 @@ This repository is considered excluded from hacktoberfest, so contributions here
 - [Germany](#germany):de:
 - [India](#india):india:
 - [Indonesia](#indonesia):indonesia:
+- [Italy](#italy):it:
 - [Japan](#japan):jp:
 - [UK](#uk):uk:
 - [USA](#usa):us:
@@ -99,6 +100,12 @@ This repository is considered excluded from hacktoberfest, so contributions here
 - [Reforestaction](https://www.reforestaction.com/en/indonesia)<img src="https://www.reforestaction.com/sites/default/files/logoraen.jpg" width=20>
 - [Trees4Trees](https://trees4trees.org/)<img src="https://trees4trees.org/wp-content/uploads/2020/07/logo-t4t.png" width=20>
 - [LindungiHutan](https://lindungihutan.com/)<img src="https://lindungihutan.com/public/img-redesign/logo_lindungihutan.png" width=20>
+
+## Italy
+
+- [Treedom](https://www.treedom.net/it/projects/italy/)
+- [Ecobnb](https://ecobnb.it/blog/piantare-alberi-italia/)
+
 
 ## Japan
 
